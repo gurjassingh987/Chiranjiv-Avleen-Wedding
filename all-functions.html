@@ -1,0 +1,1315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Chiranjiv & Avleen | Wedding Celebrations</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Bodoni+Moda:wght@500;600&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --wine:#451b2b;
+  --wine-dark:#260e19;
+  --blush:#f6e6df;
+  --blush-deep:#ead0c7;
+  --gold:#b18a50;
+  --gold-light:#e7cf9d;
+  --ink:#39232a;
+  --cream:#fff8ef;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+  background:var(--wine-dark);
+  font-family:'Montserrat',sans-serif;
+  overflow-x:hidden;
+}
+
+section {
+  position:relative;
+  min-height:100svh;
+  overflow:hidden;
+}
+
+button { font:inherit; }
+
+/* GOLD DETAILS */
+
+.gold-line {
+  width:75px;
+  height:1px;
+  background:linear-gradient(to right,transparent,var(--gold),transparent);
+  margin:24px auto;
+}
+
+.eyebrow {
+  font-size:9px;
+  letter-spacing:4px;
+  text-transform:uppercase;
+}
+
+.script {
+  font-family:'Great Vibes',cursive;
+}
+
+/* FLOATING MUSIC CONTROL */
+
+.music-control {
+  position:fixed;
+  z-index:100;
+  right:19px;
+  bottom:20px;
+  width:47px;
+  height:47px;
+  border-radius:50%;
+  border:1px solid var(--gold);
+  background:rgba(38,14,25,.92);
+  color:var(--gold-light);
+  font-size:19px;
+  cursor:pointer;
+  box-shadow:0 4px 20px #0004;
+}
+
+/* 1. OPENING ENVELOPE */
+
+.cover {
+  background:
+    radial-gradient(ellipse at center,#74394a 0%,#451b2b 48%,#260e19 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:30px 20px;
+  color:var(--gold-light);
+}
+
+.cover:before {
+  content:"";
+  position:absolute;
+  inset:17px;
+  border:1px solid rgba(231,207,157,.55);
+}
+
+.cover:after {
+  content:"";
+  position:absolute;
+  inset:25px;
+  border:1px solid rgba(231,207,157,.2);
+}
+
+.cover-content {
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:500px;
+}
+
+.cover-ornament {
+  font-size:25px;
+  color:var(--gold-light);
+  margin-bottom:25px;
+}
+
+.cover-title {
+  font-family:'Cinzel',serif;
+  font-size:clamp(16px,4vw,23px);
+  letter-spacing:5px;
+  font-weight:400;
+  line-height:1.7;
+}
+
+.envelope {
+  width:min(290px,78vw);
+  height:190px;
+  margin:45px auto 35px;
+  position:relative;
+  background:linear-gradient(145deg,#f5e1cf,#d5b58d);
+  box-shadow:0 15px 45px #13081088;
+  cursor:pointer;
+  border:1px solid #d4b77f;
+}
+
+.envelope:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(145deg,#fff0dc,#d5b58d);
+  clip-path:polygon(0 0,50% 55%,100% 0);
+  z-index:2;
+  transform-origin:top;
+  transition:transform 1s ease;
+}
+
+.envelope:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(35deg,#d4b58b,#f5e3d1);
+  clip-path:polygon(0 100%,50% 43%,100% 100%);
+  z-index:3;
+}
+
+.seal {
+  position:absolute;
+  z-index:4;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  width:53px;
+  height:53px;
+  background:#7a263b;
+  border:2px solid var(--gold-light);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:#f5dfb7;
+  font-family:'Cinzel',serif;
+  font-size:16px;
+  box-shadow:0 3px 12px #0003;
+}
+
+.envelope.open:before {
+  transform:rotateX(180deg);
+}
+
+.tap-text {
+  color:#f2dfbd;
+  font-size:9px;
+  letter-spacing:4px;
+  animation:pulse 1.8s infinite;
+}
+
+@keyframes pulse {
+  50% { opacity:.45; }
+}
+
+/* 2. LOGO REVEAL */
+
+.wedding-logo {
+  width: min(290px, 75vw);
+  height: auto;
+  display: block;
+  margin: 0 auto 25px;
+  object-fit: contain;
+}
+
+.logo-names {
+  font-family: 'Dancing Script', 'Great Vibes', 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(48px, 11vw, 76px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #451b2b;
+  text-shadow: 0.5px 0 currentColor;
+}
+
+.logo-names span {
+  display: block;
+  color: #b18a50;
+  font-size: 0.65em;
+  margin: 3px 0;
+}
+.logo-page {
+  background:
+    radial-gradient(ellipse at center,#fff8ef 0%,#f6e6df 72%);
+  color:var(--wine);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:80px 25px;
+}
+
+.logo-page:before,
+.logo-page:after {
+  content:"";
+  position:absolute;
+  width:230px;
+  height:230px;
+  border:1px solid rgba(177,138,80,.35);
+  border-radius:50%;
+}
+
+.logo-page:before { top:-150px; left:-100px; }
+.logo-page:after { bottom:-150px; right:-100px; }
+
+.logo-content {
+  position:relative;
+  z-index:2;
+}
+
+.ac-logo {
+  width:150px;
+  height:150px;
+  border:1px solid var(--gold);
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 auto 35px;
+  font-family:'Cinzel',serif;
+  font-size:43px;
+  color:var(--wine);
+  letter-spacing:-7px;
+  outline:1px solid rgba(177,138,80,.3);
+  outline-offset:8px;
+}
+
+.ac-logo span {
+  font-size:23px;
+  color:var(--gold);
+  margin:0 5px;
+}
+
+/* 3. SCRATCH SAVE THE DATE */
+
+.scratch-page {
+  background:
+    radial-gradient(ellipse at top,#713749 0%,#451b2b 58%,#2b101c 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:90px 20px;
+  color:var(--cream);
+}
+
+.scratch-page:before {
+  content:"";
+  position:absolute;
+  inset:17px;
+  border:1px solid rgba(231,207,157,.45);
+}
+
+.scratch-content {
+  position:relative;
+  z-index:2;
+  width:100%;
+  max-width:500px;
+}
+
+.scratch-content h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(48px,10vw,72px);
+  font-weight:400;
+  color:var(--gold-light);
+  margin:18px 0;
+}
+
+.scratch-instruction {
+  font-size:9px;
+  letter-spacing:3px;
+  color:#f3dfc6;
+  margin-bottom:28px;
+}
+
+.scratch-area {
+  position:relative;
+  width:min(320px,85vw);
+  height:145px;
+  margin:0 auto;
+  background:#fff2df;
+  border:1px solid var(--gold-light);
+  box-shadow:0 10px 35px #16081166;
+  touch-action:none;
+}
+
+.scratch-reveal {
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:var(--wine);
+  background:linear-gradient(135deg,#fff9ed,#ead1ae);
+}
+
+.scratch-reveal small {
+  font-size:9px;
+  letter-spacing:4px;
+  margin-bottom:10px;
+}
+
+.scratch-reveal strong {
+  font-family:'Cinzel',serif;
+  font-size:clamp(24px,7vw,35px);
+  font-weight:500;
+}
+
+#scratchCanvas {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  z-index:2;
+  cursor:crosshair;
+}
+
+.scratch-hint {
+  margin-top:20px;
+  color:var(--gold-light);
+  font-size:9px;
+  letter-spacing:2px;
+}
+
+.reveal-button {
+  margin-top:20px;
+  padding:11px 20px;
+  color:var(--gold-light);
+  background:transparent;
+  border:1px solid var(--gold);
+  font-size:9px;
+  letter-spacing:2px;
+  cursor:pointer;
+}
+
+/* 4. RECEPTION INVITATION */
+
+.invite-page {
+  background:
+    radial-gradient(ellipse at top left,#fffaf2,#f6e6df 75%);
+  color:var(--wine);
+  padding:90px 22px 75px;
+  text-align:center;
+}
+
+.invite-frame {
+  max-width:950px;
+  margin:auto;
+  border:1px solid rgba(177,138,80,.5);
+  padding:38px 25px 50px;
+  position:relative;
+}
+
+.invite-frame:before {
+  content:"";
+  position:absolute;
+  inset:8px;
+  border:1px solid rgba(177,138,80,.2);
+  pointer-events:none;
+}
+
+.invite-heading {
+  font-family:'Cinzel',serif;
+  font-size:11px;
+  letter-spacing:5px;
+  color:var(--gold);
+  margin-bottom:20px;
+}
+
+.invite-title {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(48px,10vw,78px);
+  font-weight:400;
+  line-height:1.2;
+}
+
+.invite-description {
+  font-family:'Cormorant Garamond',serif;
+  font-size:23px;
+  line-height:1.5;
+  max-width:480px;
+  margin:18px auto 30px;
+  color:#70515a;
+}
+
+.couple-photo-frame {
+  width:min(370px,85%);
+  height:510px;
+  margin:35px auto;
+  overflow:hidden;
+  border:7px solid #fffaf3;
+  outline:1px solid var(--gold);
+  border-radius:190px 190px 5px 5px;
+  box-shadow:0 12px 35px #5a2a3425;
+  background:#e8d0c4;
+}
+
+.couple-photo {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 24%;
+  display:block;
+}
+
+.invite-names {
+  font-family:'Cinzel',serif;
+  font-size:clamp(19px,5vw,27px);
+  letter-spacing:2px;
+  line-height:1.7;
+  color:var(--wine);
+}
+
+.invite-date {
+  font-family:'Cormorant Garamond',serif;
+  font-size:30px;
+  color:var(--gold);
+  margin:20px 0 8px;
+}
+
+.invite-time {
+  font-size:10px;
+  letter-spacing:4px;
+  margin:12px 0 25px;
+}
+
+.venue-name {
+  font-family:'Cinzel',serif;
+  font-size:17px;
+  letter-spacing:2px;
+  margin-bottom:10px;
+}
+
+.venue-address {
+  font-family:'Cormorant Garamond',serif;
+  font-size:21px;
+  line-height:1.5;
+  color:#795b60;
+}
+
+.map-button {
+  display:inline-block;
+  margin-top:28px;
+  padding:15px 27px;
+  background:var(--wine);
+  border:1px solid var(--gold);
+  color:#f6e6df;
+  font-size:9px;
+  letter-spacing:3px;
+  transition:.3s;
+}
+
+.map-button:hover {
+  background:var(--gold);
+  color:var(--wine);
+}
+
+/* 5. COUNTDOWN */
+
+.countdown-page {
+  background:
+    radial-gradient(ellipse at center,#71384a 0%,#451b2b 58%,#260e19 100%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:var(--cream);
+  padding:90px 20px;
+}
+
+.countdown-page:before {
+  content:"";
+  position:absolute;
+  inset:18px;
+  border:1px solid rgba(231,207,157,.45);
+}
+
+.countdown-inner {
+  position:relative;
+  z-index:2;
+  width:100%;
+}
+
+.countdown-inner h2 {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(54px,11vw,85px);
+  font-weight:400;
+  color:var(--gold-light);
+  margin:25px 0 12px;
+}
+
+.countdown-inner p {
+  font-family:'Cormorant Garamond',serif;
+  font-size:23px;
+  color:#f1dcd0;
+}
+
+.timer {
+  display:flex;
+  justify-content:center;
+  gap:clamp(15px,5vw,45px);
+  flex-wrap:wrap;
+  margin:55px auto;
+}
+
+.timer-item { min-width:60px; }
+
+.timer-item strong {
+  display:block;
+  font-family:'Cinzel',serif;
+  font-size:clamp(30px,7vw,49px);
+  font-weight:400;
+  color:var(--gold-light);
+}
+
+.timer-item small {
+  display:block;
+  margin-top:10px;
+  font-size:8px;
+  letter-spacing:3px;
+  color:#e8cbb8;
+}
+
+/* 6. CLOSING PAGE */
+
+.closing-page {
+  background:
+    radial-gradient(ellipse at center,#fff9f1,#f1ded6);
+  color:var(--wine);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:85px 22px;
+}
+
+.closing-inner {
+  max-width:600px;
+  width:100%;
+  position:relative;
+  z-index:2;
+}
+
+.closing-ornament {
+  color:var(--gold);
+  font-size:30px;
+  margin-bottom:22px;
+}
+
+.closing-title {
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(52px,10vw,82px);
+  font-weight:400;
+}
+
+.punchline {
+  max-width:420px;
+  margin:22px auto;
+  font-family:'Cormorant Garamond',serif;
+  font-size:25px;
+  line-height:1.5;
+  color:#75545d;
+}
+
+.hashtag {
+  font-family:'Cinzel',serif;
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:15px;
+  margin:30px 0;
+}
+
+.closing-map {
+  display:inline-block;
+  border:1px solid var(--gold);
+  color:var(--wine);
+  padding:15px 24px;
+  font-size:9px;
+  letter-spacing:3px;
+  margin-top:8px;
+}
+
+.closing-names {
+  font-family:'Cinzel',serif;
+  font-size:12px;
+  letter-spacing:3px;
+  margin-top:45px;
+}
+
+/* MOBILE */
+
+@media(max-width:500px) {
+  .couple-photo-frame {
+    height:430px;
+    width:88%;
+  }
+
+  .invite-frame { padding:32px 15px 40px; }
+
+  .scratch-area { height:135px; }
+
+  .timer { gap:18px; }
+}
+  
+.parents-names {
+  margin: 28px auto 18px;
+  text-align: center;
+}
+
+.parent-group {
+  margin: 17px 0;
+}
+
+.parent-group span {
+  display: block;
+  font-family: 'Cinzel', serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #b18a50;
+  margin-bottom: 7px;
+}
+
+.parent-group p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  font-weight: 500;
+  color: #451b2b;
+}
+
+
+/* Ceremony itinerary: uses the existing invitation palette and typography. */
+.event-details { padding: 12px 0 18px; }
+.event-name { font-family:'Cinzel',serif; color:var(--wine); font-size:clamp(20px,5vw,30px); font-weight:500; line-height:1.4; }
+.event-details .invite-date { margin-top:12px; }
+.event-details .map-button { margin-top:20px; }
+.event-details .gold-line { margin:26px auto; }
+.scratch-reveal strong { line-height:1.22; text-align:center; }
+
+/* Groom-family host wording, in the existing invitation typography. */
+.host-names { display:inline-block; font-weight:600; color:var(--wine); margin-bottom:8px; }
+.envelope:focus-visible,.music-control:focus-visible { outline:2px solid var(--gold-light); outline-offset:4px; }
+
+/* Royal textile finish: decorative only; the original invitation content remains unchanged. */
+:root {
+  --royal-backdrop: url("assets/cover-landscape.webp");
+}
+@media (max-width: 719px), (max-aspect-ratio: 1/1) {
+  :root { --royal-backdrop: url("assets/cover-portrait.webp"); }
+}
+.cover, .scratch-page, .countdown-page {
+  background-color:#451b2b;
+  background-image:linear-gradient(180deg,rgba(31,8,19,.05),rgba(31,8,19,.14)),var(--royal-backdrop);
+  background-repeat:no-repeat;
+  background-position:center;
+  /* Keep the delicately embroidered corners in view on both phone and desktop. */
+  background-size:100% 100%;
+}
+.cover:before,.scratch-page:before,.countdown-page:before {
+  inset:11px;
+  border-color:rgba(231,207,157,.24);
+  pointer-events:none;
+}
+.cover:after { inset:17px; border-color:rgba(231,207,157,.10); pointer-events:none; }
+.cover-title,.scratch-content h2,.countdown-inner h2 { text-shadow:0 2px 16px #21061155; }
+.envelope { box-shadow:0 18px 52px #130810b0,0 0 28px #e4be7320; }
+.scratch-area { border:2px solid #d3ad6a; box-shadow:0 15px 40px #16081188,0 0 0 3px #e7cf9d33; border-radius:3px; overflow:hidden; }
+.reveal-button { background:rgba(255,237,194,.06); border-color:#c9a264; transition:background .25s,border-color .25s; }
+.reveal-button:hover,.reveal-button:focus-visible { background:rgba(235,204,146,.15); border-color:var(--gold-light); }
+.timer { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); max-width:560px; gap:clamp(6px,2vw,16px); }
+.timer-item { min-width:0; padding:clamp(12px,2.5vw,20px) 3px; border:1px solid rgba(231,207,157,.4); background:rgba(37,7,19,.26); box-shadow:0 5px 18px #20071433; }
+.timer-item small { letter-spacing:clamp(1px,.55vw,3px); }
+/* The full names remain comfortably on separate lines, including on narrow mobile screens. */
+.logo-page { padding:clamp(45px,8vh,80px) 18px; }
+.logo-content { width:100%; max-width:640px; }
+.wedding-logo { width:min(290px,68vw); border-radius:7px; }
+/* Soften only the image's outer edge to blend the ivory monogram into its background. */
+@supports (mask-composite:intersect) {
+  .wedding-logo { mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent),linear-gradient(180deg,transparent,#000 4%,#000 96%,transparent); mask-composite:intersect; }
+}
+.logo-names { font-size:clamp(31px,8.4vw,70px); line-height:1.18; text-shadow:none; }
+.logo-names .person-name { display:block; }
+.logo-names span { margin:5px 0; }
+.logo-caption { color:#76523e; letter-spacing:2.6px; font-size:clamp(9px,2.3vw,13px); }
+@media (max-width:360px) { .timer-item strong{font-size:27px;} .timer-item small{font-size:7px;} }
+
+:root {
+  --ivory-arch:url("assets/ivory-portrait.webp");
+  --date-jaali:url("assets/date-portrait.webp");
+  --count-palace:url("assets/palace-portrait.webp");
+  --closing-courtyard:url("assets/closing-portrait.webp");
+  --ceremony-art:url("assets/ceremony-art.webp");
+}
+
+/* Signature editorial wedding typography and six distinct section treatments. */
+:root { --editorial:'Bodoni Moda','Cormorant Garamond',Georgia,serif; }
+.cover { background-size:100% 100%; padding:44px 22px; }
+.cover-title { font-family:var(--editorial); font-size:clamp(22px,5vw,34px); letter-spacing:.16em; font-weight:500; line-height:1.5; }
+.envelope { display:block; appearance:none; position:relative; isolation:isolate; border:1px solid #f2d7a0; border-radius:4px; margin:38px auto 24px; width:min(310px,76vw); height:clamp(170px,49vw,205px); background:linear-gradient(135deg,#f9ecd4,#dbbd8a 70%,#e8d2ac); box-shadow:0 20px 48px #13081090,0 0 0 4px #d5b78122; transition:filter .35s,transform .35s; }
+.envelope:hover { filter:brightness(1.04); transform:translateY(-3px); }
+.envelope:before { background:linear-gradient(160deg,#fff5df,#e2c292 62%,#cda873); border-top:1px solid #fff2cb; }
+.envelope:after { background:linear-gradient(30deg,#c5a173,#f5e6ce 55%,#debd90); }
+.seal { width:62px;height:62px; background:radial-gradient(circle at 32% 28%,#a74751,#762137 64%,#4b1726); border:3px double #e7c58b; font-family:var(--editorial); font-size:20px; text-shadow:0 2px 4px #290511; box-shadow:0 4px 11px #34152288,inset 0 0 0 3px #a35b5e44; }
+.open-label { border:1px solid #d6b471; background:linear-gradient(120deg,#f6dead,#cea45f); color:#42172a; font-family:'Montserrat',sans-serif; font-size:11px; letter-spacing:2.4px; font-weight:600; padding:14px 24px; cursor:pointer; border-radius:2px; transition:box-shadow .25s,transform .25s; }
+.open-label:hover { box-shadow:0 0 24px #f2cf8260; transform:translateY(-2px); }
+.open-label:focus-visible { outline:2px solid #ffedbf; outline-offset:4px; }
+.logo-page { background:radial-gradient(ellipse at center,#fbf3e6,#eddbc5 76%,#dbbda1); padding:30px 16px; }
+.logo-page:before,.logo-page:after { display:none; }
+.logo-content { background-image:var(--ivory-arch); background-size:100% 100%; background-position:center; background-repeat:no-repeat; width:min(530px,100%); min-height: min(735px,calc(100svh - 55px)); padding:clamp(115px,20vh,180px) 18px 65px; display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 12px 50px #79532d20; border-radius:2px; }
+.wedding-logo { width:min(230px,59vw); margin:0 auto 20px; }
+.logo-names { font-family:var(--editorial); font-size:clamp(32px,7.8vw,61px); line-height:1.12; letter-spacing:-.035em; font-weight:500; color:#481a2d; }
+.logo-names span { font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-style:italic; font-size:.72em; margin:7px 0; color:#a57a3f; }
+.logo-caption { font-size:10px; font-weight:500; color:#60462f; letter-spacing:3px; }
+.logo-content .gold-line { margin:20px auto; }
+.scratch-page { background-color:#31070f; background-image:radial-gradient(ellipse at center,transparent 25%,rgba(24,2,10,.42) 100%),var(--date-jaali); background-repeat:no-repeat; background-size:100% 100%,auto 100%; background-position:center; padding:110px 20px; }
+.scratch-page:before { border:0; }
+.scratch-content { max-width:460px; }
+.scratch-content h2,.countdown-inner h2 { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(43px,10vw,78px); font-style:italic; font-weight:500; line-height:1.08; margin:16px 0 21px; color:#f3dba2; }
+.scratch-instruction { font-size:10px; letter-spacing:2.1px; line-height:1.5; margin-bottom:23px; }
+.scratch-area { width:min(376px,77vw); height:clamp(142px,40vw,183px); border:3px double #f0cf8e; box-shadow:0 10px 45px #0f0207a0,0 0 0 6px #b98b3440; border-radius:3px; overflow:hidden; touch-action:none; }
+.scratch-reveal { background:linear-gradient(135deg,#fff8e9,#e9cfa5); color:#431626; border:1px solid #c69b59; }
+.scratch-reveal small { color:#654029; font-size:10px; letter-spacing:2.6px; line-height:1.4; max-width:90%; }
+.scratch-reveal strong { font-family:var(--editorial); font-weight:500; font-size:clamp(24px,6.8vw,36px); line-height:1.08; }
+.scratch-hint { margin-top:20px; font-size:10px; line-height:1.4; letter-spacing:1.5px; }
+.reveal-button { margin-top:17px; font-size:10px; letter-spacing:1.8px; padding:12px 20px; background:rgba(255,226,165,.10); }
+.scratch-area.date-revealed { animation:goldReveal .85s ease both; }
+@keyframes goldReveal { 0%{box-shadow:0 0 0 #f4d89f00; transform:scale(.98);} 50%{box-shadow:0 0 40px #f4d89f50;} 100%{transform:scale(1);} }
+.invite-page { background:radial-gradient(ellipse at top,#f9e4d2,#e8d4c1 88%); padding:60px 18px; }
+.invite-frame { width:100%; max-width:790px; background:linear-gradient(120deg,#fffaf2,#f9ebdf 78%); border:1px solid #b99965; padding:clamp(34px,7vw,62px) clamp(16px,5vw,54px) 52px; box-shadow:0 12px 50px #69422612; }
+.invite-frame:before { inset:8px; border:1px solid #d2b88b80; }
+.invite-heading { font-family:'Montserrat',sans-serif; font-size:10px; letter-spacing:3px; color:#8a6635; margin-bottom:22px; line-height:1.55; }
+.invite-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(43px,9vw,67px); font-weight:500; font-style:italic; line-height:1.08; }
+.invite-description { font-size:clamp(19px,4.9vw,25px); color:#583e37; line-height:1.5; max-width:510px; margin:18px auto 28px; }
+.host-names { font-family:var(--editorial); font-size:clamp(20px,5.1vw,27px); font-weight:500; color:#4f2033; line-height:1.4; }
+.couple-photo-frame { width:min(340px,83%); height:clamp(342px,83vw,512px); border:6px solid #fff8ee; outline:1px solid #b38b50; box-shadow:0 18px 36px #4d1b2920,0 0 0 5px #c4a16c1f; margin:34px auto; }
+.invite-names { font-family:var(--editorial); text-transform:none; letter-spacing:-.025em; font-weight:500; color:#4c1d2e; line-height:1.12; margin:25px auto 36px; }
+.invite-names .main-name { display:block; font-size:clamp(29px,7vw,47px); }
+.invite-names .couple-amp { display:block; font-family:'Cormorant Garamond',Georgia,serif; font-style:italic; font-size:35px; color:#a77a41; margin:9px 0; }
+.invite-names .parent-group { margin:16px auto 0; }
+.invite-names .parent-group span { color:#8e6d43; font-size:10px; letter-spacing:1.8px; }
+.invite-names .parent-group p { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(17px,4.7vw,23px); line-height:1.4; letter-spacing:0; margin-top:2px; }
+.function-list { display:grid; gap:18px; max-width:620px; margin:0 auto; text-align:left; }
+.function-heading { text-align:center; font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(32px,7vw,46px); font-weight:500; color:#5d2a39; font-style:italic; margin:28px 0 18px; }
+.event-card { --accent:#a87d49; --paper:#f6e8dc; padding:14px; background:linear-gradient(120deg,var(--paper),#fffaf3 80%); border:1px solid #ccb28b; border-top:3px solid var(--accent); box-shadow:0 5px 15px #5631210c; border-radius:3px; overflow:hidden; }
+.event-card-head { display:grid; grid-template-columns:minmax(82px,128px) minmax(0,1fr); gap:clamp(12px,3vw,20px); align-items:center; }
+.event-art { background-image:var(--ceremony-art); background-size:400% 200%; background-repeat:no-repeat; aspect-ratio:1; border:1px solid #ddc397; border-radius:54% 54% 3px 3px / 36% 36% 3px 3px; box-shadow:0 3px 10px #42232b17; }
+.event-sagan { --accent:#803448; --paper:#f6e0e2; } .event-sagan .event-art {background-position:0 0;}
+.event-haldi { --accent:#b98219; --paper:#faedc6; } .event-haldi .event-art {background-position:33.3333% 0;}
+.event-jaago { --accent:#b15339; --paper:#f9ded0; } .event-jaago .event-art {background-position:66.6667% 0;}
+.event-sehra { --accent:#936a3d; --paper:#f6e6d3; } .event-sehra .event-art {background-position:100% 0;}
+.event-ravangi { --accent:#7c3440; --paper:#f4dfd7; } .event-ravangi .event-art {background-position:0 100%;}
+.event-baraat { --accent:#9e5a32; --paper:#f6e2cf; } .event-baraat .event-art {background-position:33.3333% 100%;}
+.event-laavan { --accent:#78856c; --paper:#edf0e1; } .event-laavan .event-art {background-position:66.6667% 100%;}
+.event-reception { --accent:#b29157; --paper:#f8eddb; } .event-reception .event-art {background-position:100% 100%;}
+.event-card .event-name { font-family:var(--editorial); font-size:clamp(20px,5vw,30px); line-height:1.13; font-weight:500; letter-spacing:-.02em; color:#4e2330; margin:0 0 9px; }
+.event-card .invite-date { margin:0 0 6px; color:#705238; font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:clamp(17px,4.5vw,22px); line-height:1.28; }
+.event-card .invite-time { font-size:10px; letter-spacing:1.15px; font-weight:600; color:#5b3b32; line-height:1.45; margin:0; }
+.event-venue { margin-top:14px; border-top:1px solid #d9c6af; }
+.event-venue summary { list-style:none; cursor:pointer; padding:13px 1px 2px; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:3px 12px; color:#6e3e3f; }
+.event-venue summary::-webkit-details-marker { display:none; }
+.event-venue summary:focus-visible { outline:2px solid #a77a41; outline-offset:4px; }
+.venue-summary-label { font-family:'Montserrat',sans-serif; font-size:9px; letter-spacing:1.3px; font-weight:600; color:#8b633e; grid-column:1; }
+.event-venue .venue-name { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(19px,4.7vw,24px); color:#4d2932; font-weight:600; letter-spacing:0; line-height:1.18; margin-bottom:0; grid-column:1; }
+.venue-chevron { grid-column:2;grid-row:1/3;width:32px;height:32px;display:grid;place-items:center;border:1px solid #b79563;border-radius:50%;font-size:22px;font-weight:400;line-height:1;color:#8f6038;background:#fff9ec;transition:transform .35s; }
+.event-venue[open] .venue-chevron { transform:rotate(45deg); }
+.venue-reveal { padding:10px 0 4px; }
+.event-venue[open] .venue-reveal { animation:venueUnfold .42s ease both; }
+@keyframes venueUnfold {from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+.venue-reveal .venue-address { font-size:clamp(17px,4.6vw,21px); line-height:1.35; color:#735249; }
+.venue-reveal .map-button { margin:12px 0 0; padding:11px 15px; font-size:9px; letter-spacing:1.2px; text-decoration:none; line-height:1.4; }
+.countdown-page { background-color:#210911; background-image:linear-gradient(180deg,rgba(29,6,15,.20),rgba(29,6,15,.57)),var(--count-palace); background-size:cover; background-position:center 38%; padding:94px 18px; }
+.countdown-page:before { border:0; }
+.countdown-inner { max-width:660px; padding:35px 15px; background:radial-gradient(ellipse at center,#240a15b8,transparent 75%); }
+.countdown-inner p { color:#fff0da; font-size:clamp(19px,4.8vw,25px); }
+.timer { max-width:530px; margin:36px auto; }
+.timer-item { border:1px solid #c6a265aa; background:linear-gradient(180deg,#512d31a8,#210a14b8); box-shadow:0 8px 22px #04000560; border-radius:2px; }
+.timer-item strong { font-family:var(--editorial); color:#f4dfb6; font-size:clamp(28px,7vw,48px); font-variant-numeric:tabular-nums; }
+.timer-item small { color:#f5ddba; font-size:9px; letter-spacing:1.1px; }
+.closing-page { background-color:#efddc7; background-image:linear-gradient(180deg,#f5e4cf33,#f9eee099),var(--closing-courtyard); background-size:100% 100%,auto 100%; background-repeat:no-repeat; background-position:center; padding:100px 22px; }
+.closing-inner { max-width:500px; border:1px solid #c1a87999; padding:35px 18px; background:#fff9ecdd; box-shadow:0 10px 35px #5e39201c; }
+.closing-title { font-family:'Cormorant Garamond',Georgia,serif; font-size:clamp(44px,10vw,69px); font-style:italic; font-weight:500; }
+.closing-names { font-family:var(--editorial); font-size:clamp(17px,4.2vw,23px); text-transform:none; letter-spacing:0; margin-top:25px; }
+.closing-map { background:#4d2433;color:#fff4dc; text-decoration:none; border-color:#a57b47; }
+.music-control { box-shadow:0 3px 18px #15091055; }
+.music-status { position:fixed; z-index:110; right:70px;bottom:24px; border:1px solid #ccab77; font-family:'Montserrat',sans-serif; font-size:11px; line-height:1.4; background:#381c27;color:#fff0d6; padding:9px 12px; max-width:200px; border-radius:3px; }
+.music-status[hidden] {display:none!important;}
+/* Subtle staggered visual reveals; content stays accessible even without JavaScript. */
+@keyframes gracefulRise {from{opacity:.25;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@keyframes eventSlide {from{opacity:.2;transform:translate(var(--entry-x,16px),24px)}to{opacity:1;transform:translate(0,0)}}
+@keyframes artAppear {from{opacity:.35;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+.reveal-on-scroll.in-view:not(.event-card) { animation:gracefulRise .9s cubic-bezier(.2,.7,.2,1) both; }
+.event-card { --entry-x:16px; } .event-card:nth-child(even) {--entry-x:-16px;}
+.event-card.in-view { animation:eventSlide .7s cubic-bezier(.2,.7,.2,1) both; }
+.event-card.in-view .event-art { animation:artAppear .85s .12s ease both; }
+@media(max-width:680px) {
+  .logo-page {padding:22px 12px;}
+  .logo-content {min-height:min(735px,calc(100svh - 44px));padding:clamp(100px,18vh,150px) 18px 58px;}
+  .scratch-page {background-size:100% 100%,100% 100%;padding:112px 18px;}
+  .closing-page {background-size:100% 100%,100% 100%;}
+  .invite-page {padding:40px 12px;}
+  .invite-frame {padding:36px 15px 40px;}
+  .invite-frame:before {inset:5px;}
+  .event-card {padding:11px;} .event-card-head {grid-template-columns:minmax(75px,100px) minmax(0,1fr);gap:12px;}
+}
+@media(max-width:360px){.event-card-head{grid-template-columns:74px minmax(0,1fr);gap:9px;}.event-card .event-name{font-size:19px;}.timer-item small{font-size:7px;}.timer-item strong{font-size:26px;}.scratch-instruction{font-size:9px;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.reveal-on-scroll,.reveal-on-scroll *, .scratch-area.date-revealed,.venue-reveal{animation:none!important;transition:none!important;}.envelope:before{transition:none!important;}}
+
+[hidden]{display:none!important;}
+:root {
+ --ivory-landscape:url("assets/ivory-landscape.webp");
+ --date-landscape:url("assets/date-landscape.webp");
+ --palace-landscape:url("assets/palace-landscape.webp");
+ --closing-landscape:url("assets/closing-landscape.webp");
+}
+
+/* Mobile-first final artwork treatment: a portrait wallpaper on every tall screen. */
+section { width:100%; min-height:100vh; min-height:100svh; }
+.logo-page { background-color:#f5e5d0; background-image:var(--ivory-arch); background-size:100% 100%; background-repeat:no-repeat; background-position:center; padding:clamp(104px,17vh,163px) 20px 65px; }
+.logo-content { background:none; min-height:0; width:min(100%,590px); padding:0; box-shadow:none; }
+.logo-names { font-size:clamp(34px,9.4vw,54px); line-height:1.15; }
+.logo-page .wedding-logo { width:min(240px,62vw); }
+.scratch-page { background-size:100% 100%,100% 100%; background-position:center; padding:clamp(100px,15vh,145px) 20px; }
+.countdown-page { background-size:cover; background-position:center 38%; }
+.closing-page { background-size:100% 100%,100% 100%; background-position:center; }
+/* Every artwork has a matching wide composition, selected only on wide screens. */
+@media (min-width:720px) and (min-aspect-ratio:1/1) {
+ .logo-page { background-image:var(--ivory-landscape); padding:clamp(95px,13vh,150px) 25px 86px; }
+ .logo-names { font-size:clamp(46px,4.5vw,67px); }
+ .scratch-page { background-image:radial-gradient(ellipse at center,transparent 25%,rgba(24,2,10,.20) 100%),var(--date-landscape); background-size:100% 100%,100% 100%; }
+ .countdown-page { background-image:linear-gradient(180deg,rgba(29,6,15,.20),rgba(29,6,15,.57)),var(--palace-landscape); background-size:cover; background-position:center; }
+ .closing-page { background-image:linear-gradient(180deg,#f5e4cf22,#f9eee066),var(--closing-landscape); background-size:100% 100%,100% 100%; }
+}
+/* The original C&A floral monogram is the medallion, not separate typed initials. */
+.seal { width:clamp(75px,21vw,94px);height:clamp(75px,21vw,94px);border:3px solid #762137;outline:1px solid #e6c386;box-shadow:0 4px 12px #37132288;background:#f8e6cc;overflow:hidden;display:grid;place-items:center; }
+.seal-logo { width:90%;height:90%;display:block;object-fit:contain;border-radius:50%; }
+.envelope { margin:65px auto 25px; }
+.envelope.open:before { transform:perspective(800px) rotateX(118deg); }
+.open-label,.reveal-button,.event-venue summary,.map-button,.closing-map { min-height:44px; touch-action:manipulation; }
+.open-label,.reveal-button,.map-button,.closing-map { display:inline-flex; align-items:center;justify-content:center; }
+.reveal-button[hidden]{display:none!important;}
+.music-control { width:48px;height:48px;right:max(14px,env(safe-area-inset-right));bottom:calc(15px + env(safe-area-inset-bottom));touch-action:manipulation; }
+.music-status {bottom:calc(18px + env(safe-area-inset-bottom));right:calc(70px + env(safe-area-inset-right));max-width:min(220px,calc(100vw - 92px));}
+.event-venue summary {padding:12px 1px 7px;}
+.event-card .invite-time {font-size:12px;letter-spacing:.85px;}
+.venue-summary-label {font-size:10px;letter-spacing:1px;}
+.venue-reveal .map-button {font-size:11px;}
+@media (max-width:719px), (max-aspect-ratio: 4/5) {
+ .cover {padding: max(34px,env(safe-area-inset-top)) 18px max(44px,env(safe-area-inset-bottom));}
+ .cover-title {font-size:clamp(22px,5.9vw,30px);line-height:1.4;letter-spacing:2.6px;}
+ .envelope {margin:61px auto 22px;width:min(305px,78vw);height:clamp(164px,48vw,205px);}
+ .open-label {font-size:12px;letter-spacing:1.8px;min-height:48px;}
+ .scratch-instruction,.scratch-hint {font-size:11px;letter-spacing:1.4px;}
+ .scratch-reveal strong {font-size:clamp(27px,7.3vw,35px);}
+ .invite-page {padding:40px 11px;}
+ .invite-frame {padding:33px 14px 40px;}
+ .invite-description {font-size:clamp(21px,5.4vw,25px);}
+ .event-card {padding:12px;}
+ .event-card .event-name {font-size:clamp(20px,5.2vw,27px);}
+ .event-card .invite-date {font-size:clamp(18px,4.85vw,23px);}
+ .event-card .invite-time {font-size:12px;}
+ .event-venue .venue-name {font-size:clamp(19px,5.0vw,25px);}
+ .timer {gap:7px;}
+ .timer-item strong {font-size:clamp(27px,7.3vw,34px);}
+ .timer-item small {font-size:9px;letter-spacing:.6px;}
+ .closing-inner {width:min(100%,420px);}
+}
+@media (max-width:360px) {
+ .logo-names {font-size:clamp(30px,9.6vw,35px);}
+ .timer-item strong {font-size:25px;}
+ .timer-item small {font-size:8px;}
+ .event-card-head {grid-template-columns:72px minmax(0,1fr);gap:9px;}
+ .event-card .event-name {font-size:19px;}
+ .event-card .invite-date {font-size:17px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<audio id="weddingMusic" preload="metadata" loop playsinline>
+  <source src="assets/wedding-song.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-control" id="musicButton"
+        aria-label="Play wedding music" aria-pressed="false" title="Tap to play music" onclick="toggleMusic()">▶</button>
+<div class="music-status" id="musicStatus" role="status" hidden>Tap the music button to play the song.</div>
+
+
+<!-- PAGE 1: OPENING ENVELOPE -->
+<section class="cover" id="cover">
+  <div class="cover-content">
+    <div class="cover-ornament">✧ ❀ ✧</div>
+    <div class="eyebrow">A royal celebration awaits</div>
+
+    <h1 class="cover-title">
+      YOU ARE CORDIALLY<br>
+      INVITED
+    </h1>
+
+    <button type="button" class="envelope" id="envelope" aria-label="Open invitation and play music" onclick="openInvitation()">
+      <span class="seal"><img class="seal-logo" src="assets/wedding-monogram.webp" alt="" aria-hidden="true"></span>
+    </button>
+
+    <button class="open-label" type="button" onclick="openInvitation()">OPEN INVITATION</button>
+  </div>
+</section>
+
+
+<!-- PAGE 1 INSIDE: LOGO ONLY, NO DATE -->
+  <section class="logo-page" id="logoPage">
+  <div class="logo-content reveal-on-scroll">
+
+    <img
+      src="assets/wedding-monogram.webp"
+      class="wedding-logo"
+      alt="Chiranjiv and Avleen wedding logo">
+
+    <div class="logo-names">
+      <div class="person-name">Chiranjiv Singh</div>
+      <span>&amp;</span>
+      <div class="person-name">Avleen Kaur</div>
+    </div>
+
+    <div class="gold-line"></div>
+
+    <div class="logo-caption">A CELEBRATION OF LOVE</div>
+
+  </div>
+</section>
+
+<!-- PAGE 2: SAVE THE DATE SCRATCH CARD -->
+<section class="scratch-page" id="saveDate">
+  <div class="scratch-content reveal-on-scroll">
+    <div class="eyebrow">A little surprise awaits</div>
+
+    <h2>Save the Date</h2>
+
+    <div class="scratch-instruction">
+      SCRATCH TO REVEAL OUR SPECIAL DATES
+    </div>
+
+    <div class="scratch-area" id="scratchArea">
+      <div class="scratch-reveal">
+        <small>THE WEDDING CELEBRATIONS</small>
+        <strong>04–08 FEB<br>2027</strong>
+      </div>
+      <canvas id="scratchCanvas"></canvas>
+    </div>
+
+    <div class="scratch-hint">Rub the golden surface to reveal the date</div>
+
+    <button class="reveal-button" id="revealDateButton" type="button" onclick="revealDate()">
+      REVEAL DATE
+    </button>
+  </div>
+</section>
+
+
+<!-- PAGE 3: RECEPTION INVITATION -->
+<section class="invite-page" id="invitation">
+  <div class="invite-frame">
+    <div class="invite-heading">THE WEDDING CELEBRATIONS</div>
+
+    <h2 class="invite-title">With joyful hearts</h2>
+
+    <div class="gold-line"></div>
+
+    <p class="invite-description">
+      <strong class="host-names">Gurdeep Singh &amp;<br>Ravinder Kaur</strong><br>
+      cordially invite you to grace the wedding celebrations of their beloved son.
+    </p>
+
+      <div class="couple-photo-frame reveal-on-scroll">
+      <img
+        src="assets/couple-portrait.jpeg"
+        class="couple-photo" loading="lazy" decoding="async"
+        alt="Chiranjiv and Avleen wedding portrait">
+    </div>
+
+    <div class="invite-names reveal-on-scroll">
+      <span class="main-name">Chiranjiv Singh</span>
+      <span class="couple-amp">&amp;</span>
+      <span class="main-name">Avleen Kaur</span>
+      <div class="parent-group"><span>DAUGHTER OF</span><p>Richie Singh &amp; Baljot Kaur</p></div>
+    </div>
+<h2 class="function-heading">Wedding festivities</h2>
+<div class="function-list">
+<article class="event-card event-sagan reveal-on-scroll" data-ceremony="Sagan &amp; Ring Ceremony">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Sagan &amp; Ring Ceremony</h3><p class="invite-date">Thursday · 4 February 2027</p><p class="invite-time">8:00 PM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">PARIN AZURE</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=Parin+Azure%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-haldi reveal-on-scroll" data-ceremony="Haldi &amp; Mehendi">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Haldi &amp; Mehendi</h3><p class="invite-date">Friday · 5 February 2027</p><p class="invite-time">3:30 PM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">RESIDENCE</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><p class="venue-address">99 Baba Deep Singh Colony, inside Chatti Wind Gate</p><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=99+Baba+Deep+Singh+Colony%2C+inside+Chatti+Wind+Gate%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-jaago reveal-on-scroll" data-ceremony="Jaago">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Jaago</h3><p class="invite-date">Friday · 5 February 2027</p><p class="invite-time">9:00 PM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">RESIDENCE</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><p class="venue-address">99 Baba Deep Singh Colony, inside Chatti Wind Gate</p><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=99+Baba+Deep+Singh+Colony%2C+inside+Chatti+Wind+Gate%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-sehra reveal-on-scroll" data-ceremony="Sehrabandi">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Sehrabandi</h3><p class="invite-date">Saturday · 6 February 2027</p><p class="invite-time">6:00 PM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">RESIDENCE</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><p class="venue-address">99 Baba Deep Singh Colony, inside Chatti Wind Gate</p><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=99+Baba+Deep+Singh+Colony%2C+inside+Chatti+Wind+Gate%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-ravangi reveal-on-scroll" data-ceremony="Baraat Ravangi">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Baraat Ravangi</h3><p class="invite-date">Saturday · 6 February 2027</p><p class="invite-time">7:30 PM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">FROM OUR RESIDENCE</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><p class="venue-address">99 Baba Deep Singh Colony, inside Chatti Wind Gate</p><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=99+Baba+Deep+Singh+Colony%2C+inside+Chatti+Wind+Gate%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-baraat reveal-on-scroll" data-ceremony="Baraat">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Baraat</h3><p class="invite-date">Saturday · 6 February 2027</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">BHINDER FARM</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=Bhinder+Farm%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-laavan reveal-on-scroll" data-ceremony="Laavan">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Laavan</h3><p class="invite-date">Sunday · 7 February 2027</p><p class="invite-time">10:00 AM</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">BHALAYI KENDAR</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><a class="map-button" href="https://www.google.com/maps/search/?api=1&amp;query=Bhalayi+Kendar%2C+Amritsar%2C+Punjab%2C+India" target="_blank" rel="noopener">FIND VENUE ↗</a></div>
+  </details>
+</article>
+<article class="event-card event-reception reveal-on-scroll" data-ceremony="Wedding Reception">
+  <div class="event-card-head">
+    <div class="event-art" aria-hidden="true"></div>
+    <div class="event-card-text"><h3 class="event-name">Wedding Reception</h3><p class="invite-date">Monday · 8 February 2027</p><p class="invite-time">8:00 PM ONWARDS</p></div>
+  </div>
+  <details class="event-venue"><summary><span class="venue-summary-label">VENUE · TAP FOR DIRECTIONS</span><span class="venue-name">UTSAV FOREST RESORT</span><span class="venue-chevron" aria-hidden="true">+</span></summary>
+    <div class="venue-reveal"><p class="venue-address">Verka, Bypass Road, Vallah, Amritsar</p><a class="map-button" href="https://maps.app.goo.gl/j1tkPJsKLdZVAtE4A?g_st=ic" target="_blank" rel="noopener">GET DIRECTIONS ↗</a></div>
+  </details>
+</article>
+</div>
+  </div>
+</section>
+
+
+<!-- PAGE 4: COUNTDOWN -->
+<section class="countdown-page" id="countdown">
+  <div class="countdown-inner reveal-on-scroll">
+    <div class="eyebrow">The wait is almost over</div>
+
+    <h2>Until Forever</h2>
+
+    <p>Counting moments until we celebrate together</p>
+
+    <div class="gold-line"></div>
+
+    <div class="timer">
+      <div class="timer-item">
+        <strong id="days">0</strong>
+        <small>DAYS</small>
+      </div>
+
+      <div class="timer-item">
+        <strong id="hours">00</strong>
+        <small>HOURS</small>
+      </div>
+
+      <div class="timer-item">
+        <strong id="minutes">00</strong>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="timer-item">
+        <strong id="seconds">00</strong>
+        <small>SECONDS</small>
+      </div>
+    </div>
+
+    <div class="eyebrow" style="color:#e7cf9d;">
+      04 FEBRUARY 2027 · 8:00 PM
+    </div>
+  </div>
+</section>
+
+
+<!-- PAGE 5: CLOSING -->
+<section class="closing-page" id="closing">
+  <div class="closing-inner reveal-on-scroll">
+
+    <div class="closing-ornament">✧ ❀ ✧</div>
+
+    <div class="eyebrow" style="color:#b18a50;">
+      With love from the groom’s family
+    </div>
+
+    <h2 class="closing-title">See you there!</h2>
+
+    <div class="gold-line"></div>
+
+    <p class="punchline">
+      Magical celebrations, countless beautiful memories,
+      and a lifetime of love to follow.
+    </p>
+
+    <div class="hashtag">#AngSangMuskaan</div>
+
+    <a class="closing-map"
+       href="https://maps.app.goo.gl/j1tkPJsKLdZVAtE4A?g_st=ic"
+       target="_blank" rel="noopener">
+      FIND YOUR WAY TO THE RECEPTION ↗
+    </a>
+
+    <div class="closing-names">
+      Chiranjiv Singh &amp; Avleen Kaur
+    </div>
+  </div>
+</section>
+
+
+<script>
+// OPENING + AUDIO. A real envelope/button click invokes play() synchronously, before animation.
+let invitationOpened=false;
+const weddingMusic=document.getElementById("weddingMusic");
+const musicButton=document.getElementById("musicButton");
+const musicStatus=document.getElementById("musicStatus");
+const embeddedSong=weddingMusic.querySelector("source").getAttribute("src");
+let openingCueApplied=false, blobSource=null, fallbackUsed=false;
+function reflectMusicState(){
+  const playing=!weddingMusic.paused&&!weddingMusic.ended;
+  musicButton.textContent=playing?"♫":"▶";
+  musicButton.setAttribute("aria-label",playing?"Pause wedding music":"Play wedding music");
+  musicButton.setAttribute("aria-pressed",String(playing));
+  musicButton.title=playing?"Pause music":"Play music";
+  if(playing) musicStatus.hidden=true;
+}
+function noteMusicBlocked(){reflectMusicState();musicStatus.hidden=false;musicButton.title="Tap to play wedding music";}
+function cueOriginalSong(){
+  if(openingCueApplied||weddingMusic.readyState<1)return;
+  openingCueApplied=true;
+  if(Number.isFinite(weddingMusic.duration)&&weddingMusic.duration>41){try{weddingMusic.currentTime=41;}catch(e){}}
+}
+weddingMusic.addEventListener("loadedmetadata",cueOriginalSong);
+weddingMusic.addEventListener("playing",reflectMusicState);
+weddingMusic.addEventListener("pause",reflectMusicState);
+weddingMusic.addEventListener("ended",reflectMusicState);
+weddingMusic.addEventListener("error",()=>{
+  if(blobSource&&!fallbackUsed){fallbackUsed=true;openingCueApplied=false;weddingMusic.src=embeddedSong;weddingMusic.load();}
+  if(invitationOpened)noteMusicBlocked();
+});
+// Prepare a native local Blob MP3 before the guest taps. The embedded data source remains a fallback.
+try{
+  if(embeddedSong.startsWith("data:audio/")){
+  const binary=atob(embeddedSong.split(",",2)[1]);
+  const bytes=new Uint8Array(binary.length);
+  for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);
+  blobSource=URL.createObjectURL(new Blob([bytes],{type:"audio/mpeg"}));
+  weddingMusic.src=blobSource;
+  weddingMusic.preload="auto";
+  weddingMusic.load();
+  }
+}catch(e){/* Existing source is retained. */}
+function playWeddingMusic(){
+  try{
+    weddingMusic.muted=false;
+    try{weddingMusic.volume=1;}catch(e){}
+    // No timer, Promise continuation, scroll or animation before this gesture-bound play().
+    const playback=weddingMusic.play();
+    if(playback&&typeof playback.then==="function")playback.then(reflectMusicState).catch(noteMusicBlocked);
+    else reflectMusicState();
+  }catch(e){noteMusicBlocked();}
+}
+function openInvitation(){
+  if(weddingMusic.paused||weddingMusic.ended)playWeddingMusic();
+  if(invitationOpened)return;
+  invitationOpened=true;
+  document.getElementById("envelope").classList.add("open");
+  const reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  setTimeout(()=>document.getElementById("logoPage").scrollIntoView({behavior:reduced?"auto":"smooth"}),reduced?0:720);
+}
+function toggleMusic(){if(weddingMusic.paused||weddingMusic.ended)playWeddingMusic();else{weddingMusic.pause();musicStatus.hidden=true;}}
+if(weddingMusic.readyState>=1)cueOriginalSong();
+reflectMusicState();
+
+// SCRATCH — metallic foil, continuous finger strokes, automatic reveal at roughly half-scratched.
+const canvas=document.getElementById("scratchCanvas"),ctx=canvas.getContext("2d"),scratchArea=document.getElementById("scratchArea"),revealButton=document.getElementById("revealDateButton"),scratchHint=document.querySelector(".scratch-hint");
+let scratching=false,lastPoint=null,dateRevealed=false;
+function setupScratch(){
+  if(!ctx||dateRevealed)return;
+  const w=scratchArea.clientWidth,h=scratchArea.clientHeight,ratio=Math.min(window.devicePixelRatio||1,2);
+  if(w<1||h<1)return;
+  canvas.width=Math.round(w*ratio);canvas.height=Math.round(h*ratio);
+  canvas.style.width=w+"px";canvas.style.height=h+"px";
+  ctx.setTransform(ratio,0,0,ratio,0,0);ctx.globalCompositeOperation="source-over";
+  const g=ctx.createLinearGradient(0,0,w,h);g.addColorStop(0,"#ae8244");g.addColorStop(.25,"#f7e1ae");g.addColorStop(.5,"#d2ad68");g.addColorStop(.76,"#f5dca0");g.addColorStop(1,"#9f7439");
+  ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+  ctx.strokeStyle="#80602f85";ctx.lineWidth=1;ctx.strokeRect(10,10,w-20,h-20);ctx.strokeRect(14,14,w-28,h-28);
+  ctx.fillStyle="#56331f";ctx.textAlign="center";ctx.textBaseline="middle";ctx.font="600 12px Montserrat, sans-serif";ctx.fillText("SCRATCH TO REVEAL",w/2,h/2);
+  ctx.globalCompositeOperation="destination-out";ctx.lineCap="round";ctx.lineJoin="round";ctx.lineWidth=42;
+}
+function scratchAt(event){
+  if(!scratching||!ctx||dateRevealed)return;
+  const rect=canvas.getBoundingClientRect(),point={x:event.clientX-rect.left,y:event.clientY-rect.top};
+  if(lastPoint){ctx.beginPath();ctx.moveTo(lastPoint.x,lastPoint.y);ctx.lineTo(point.x,point.y);ctx.stroke();}
+  else{ctx.beginPath();ctx.arc(point.x,point.y,21,0,Math.PI*2);ctx.fill();}
+  lastPoint=point;
+}
+function revealDate(){
+  if(dateRevealed)return;dateRevealed=true;scratching=false;canvas.hidden=true;scratchArea.classList.add("date-revealed");revealButton.hidden=true;scratchHint.hidden=true;
+}
+function endScratch(){
+  scratching=false;lastPoint=null;if(!ctx||dateRevealed)return;
+  try{const d=ctx.getImageData(0,0,canvas.width,canvas.height).data;let empty=0,n=0;for(let i=3;i<d.length;i+=64){n++;if(d[i]<20)empty++;}if(n&&empty/n>.48)revealDate();}catch(e){}
+}
+canvas.addEventListener("pointerdown",e=>{if(dateRevealed)return;scratching=true;lastPoint=null;try{canvas.setPointerCapture(e.pointerId);}catch(_){}scratchAt(e);});
+canvas.addEventListener("pointermove",scratchAt);canvas.addEventListener("pointerup",endScratch);canvas.addEventListener("pointercancel",endScratch);
+setupScratch();if(!ctx)revealDate();
+// Only re-initialize if the card width changes significantly (orientation / layout).
+let lastScratchWidth=scratchArea.clientWidth;window.addEventListener("resize",()=>{if(!dateRevealed&&Math.abs(scratchArea.clientWidth-lastScratchWidth)>8){lastScratchWidth=scratchArea.clientWidth;setupScratch();}});
+
+// SECTION AND CEREMONY REVEALS. No content is hidden if IntersectionObserver is unavailable.
+const revealElements=document.querySelectorAll(".reveal-on-scroll");
+if("IntersectionObserver" in window&&!window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+  const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add("in-view");observer.unobserve(entry.target);}}),{threshold:.12});
+  revealElements.forEach(el=>observer.observe(el));
+}
+
+// COUNTDOWN — FIRST INVITED CELEBRATION (IST)
+const targetDate = new Date("2027-02-04T20:00:00+05:30").getTime();
+
+function updateCountdown() {
+  const distance = targetDate - Date.now();
+
+  if (distance <= 0) {
+    ["days","hours","minutes","seconds"].forEach(id => {
+      document.getElementById(id).textContent = id === "days" ? "0" : "00";
+    });
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    String(Math.floor(distance / 86400000));
+
+  document.getElementById("hours").textContent =
+    String(Math.floor(distance / 3600000) % 24).padStart(2,"0");
+
+  document.getElementById("minutes").textContent =
+    String(Math.floor(distance / 60000) % 60).padStart(2,"0");
+
+  document.getElementById("seconds").textContent =
+    String(Math.floor(distance / 1000) % 60).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+</script>
+</body>
+</html>
+

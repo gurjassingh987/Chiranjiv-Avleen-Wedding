@@ -914,6 +914,20 @@ section { width:100%; min-height:100vh; min-height:100svh; }
 .grandparent-blessings .living-blessing{margin-top:17px}
 .groom-hosts{letter-spacing:normal;text-transform:none;margin:0 auto 24px;line-height:1.5}
 .groom-hosts .host-names{display:inline-block;margin-bottom:8px}
+
+/* Family regards — mobile-first ivory stationery */
+.family-regards{display:grid;place-items:center;min-height:100svh;padding:clamp(28px,6vw,76px) 20px;background:radial-gradient(ellipse at 50% 35%,#fffaf1 0%,#f7e9dc 65%,#e9d3c1 100%);color:#451b2b;text-align:center}
+.family-regards-inner{width:min(100%,540px);position:relative;border:1px solid #b18a5080;padding:clamp(36px,8vw,64px) 20px;box-sizing:border-box;outline:1px solid #b18a5033;outline-offset:-9px}
+.family-ornament{color:#b18a50;font-size:36px;line-height:1;margin-bottom:18px}
+.family-regards h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-style:italic;font-size:clamp(36px,9vw,58px);line-height:1.08;margin:0}
+.family-regards .gold-line{margin:24px auto}
+.family-label,.family-relation{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#795b60;line-height:1.6}
+.family-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(29px,7vw,39px);font-weight:500;line-height:1.2;margin:14px 0 0}
+.family-amp{display:block;color:#b18a50;font-family:'Cormorant Garamond',Georgia,serif;font-size:25px;line-height:1.2;margin:8px 0 -6px}
+.family-welcome{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:20px;color:#795b60;line-height:1.4;margin:0 0 10px}
+.family-brother{font-family:'Cormorant Garamond',Georgia,serif;font-size:23px;font-weight:500;margin:0 0 5px}
+.family-relation{font-size:10px;letter-spacing:1.5px}
+
 </style>
 </head>
 
@@ -1054,6 +1068,23 @@ section { width:100%; min-height:100vh; min-height:100svh; }
   </div>
 </section>
 
+
+<!-- FAMILY REGARDS -->
+<section class="family-regards" id="family-regards" aria-labelledby="family-title">
+  <div class="family-regards-inner reveal-on-scroll">
+    <div class="family-ornament" aria-hidden="true">❦</div>
+    <h2 id="family-title">Together in Celebration</h2>
+    <div class="gold-line"></div>
+    <p class="family-label">With warm regards from</p>
+    <p class="family-name">Dadke Parivaar</p>
+    <span class="family-amp">&amp;</span>
+    <p class="family-name">Nanke Parivaar</p>
+    <div class="gold-line"></div>
+    <p class="family-welcome">Looking forward to welcoming you</p>
+    <p class="family-brother">Gurjas Singh</p>
+    <p class="family-relation">Younger Brother</p>
+  </div>
+</section>
 
 <!-- PAGE 4: COUNTDOWN -->
 <section class="countdown-page" id="countdown">
